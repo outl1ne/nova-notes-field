@@ -51,7 +51,7 @@ class NotesFieldServiceProvider extends ServiceProvider
     {
         if ($this->app->routesAreCached()) return;
 
-        Route::middleware(['nova'])
+        Route::middleware(['nova:api'])
             ->prefix('nova-vendor/nova-notes')
             ->namespace('\Outl1ne\NovaNotesField\Http\Controllers')
             ->group(__DIR__ . '/../routes/api.php');
